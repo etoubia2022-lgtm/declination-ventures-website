@@ -100,7 +100,7 @@ input:hover,select:hover,textarea:hover{border-color:var(--rule-strong)}
 .status{border-left:2px solid var(--rule-strong);padding-left:16px}
 .big-link{font:400 24px/30px var(--serif);overflow-wrap:anywhere;margin-bottom:12px}
 .cover-form{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:48px;align-items:center;padding-block:40px}
-.cover-form>div:first-child a,.closing p a:not(.btn){color:inherit}
+.reach a,.closing p a:not(.btn){color:inherit}
 .reach{margin-top:24px;font-size:17px;line-height:28px}
 .form-card{background:var(--surface);color:var(--ink);padding:24px;scroll-margin-top:16px}
 .form-card h2{font-size:24px;line-height:30px;margin-bottom:4px}
@@ -121,7 +121,7 @@ main+.site-footer{margin-top:0}main>section.wrap:last-child{padding-bottom:64px}
   html{scroll-padding-top:98px}
   .header-row{padding-block:12px;row-gap:8px}.wordmark img{width:210px}nav{gap:4px 20px}
   .cover-form{grid-template-columns:minmax(0,1fr);gap:24px;padding-block:32px}.cover h1{margin:0}
-  .cover-form>div:first-child{display:contents}.cover-form .lead,.cover-form .reach{order:1;margin:0}.cover-form{gap:16px}
+  .cover-form>div:first-child{display:contents}.cover-form .lead{order:1;margin:0}.cover-form .reach{margin-top:16px}.cover-form{gap:16px}
   .cover-row{padding-block:48px}.cover-mark{display:none}
   .panel{grid-template-columns:24px 1fr;column-gap:12px;padding:16px;row-gap:12px}
   .panel>div:last-child{grid-column:2}
